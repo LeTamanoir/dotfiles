@@ -1,0 +1,3 @@
+# transparent github_dark_dimmed
+inherits = "github_dark_dimmed"
+"ui.background" = {}
